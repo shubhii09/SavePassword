@@ -9,9 +9,9 @@ const Footer = () => {
       <div className="container mx-auto flex flex-col md:flex-row justify-between items-center px-6">
         {/* Left: Social Links */}
         <div className="flex space-x-6 mb-4 md:mb-0">
-          <h2>@Jatin Sharma</h2>
+          <h2>Shubham Singh Chauhan</h2>
           <a
-            href="https://github.com/Jatin-Sharma-Nitaj"
+            href="https://github.com/shubhii09"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white hover:text-gray-400 transition duration-300"
@@ -20,7 +20,7 @@ const Footer = () => {
             <FaGithub className="w-6 h-6" />
           </a>
           <a
-            href="https://www.linkedin.com/in/jatin-sharma-434723279/"
+            href="https://www.linkedin.com/in/shubham-singh-chauhan-4215b8311?"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white hover:text-blue-600 transition duration-300"
@@ -29,7 +29,7 @@ const Footer = () => {
             <FaLinkedin className="w-6 h-6" />
           </a>
           <a
-            href="https://x.com/Nitaj333"
+            href="https://x.com/shubhiihunk"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white hover:text-blue-400 transition duration-300"
